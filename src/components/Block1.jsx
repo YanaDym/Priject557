@@ -1,12 +1,12 @@
 import React from 'react'
-import vector from '../assets/Vector.png'
+// import vector from '../assets/Vector.png'
 import photo1 from '../assets/Group8.png'
 
 const Block1 = () => {
     return (
         <div>
             <div className='relative'>
-                <img src={vector} className='w-full absolute mt-[114px]'></img>
+                {/* <img src={vector} className='w-full absolute mt-[114px]'></img> */}
             </div>
             <div className='relative flex h-[625px]'>
                 <div className='flex flex-col gap-6 ml-40 mt-30 z-10'>
